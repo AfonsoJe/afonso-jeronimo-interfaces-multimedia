@@ -6,7 +6,7 @@ Aluno: Afonso Jerónimo
 
 Número: A045104
 
-Curso: Interfaces Multimédia
+Cadeira: Interfaces Multimédia
 
 Ano letivo: 2026/2027
 
