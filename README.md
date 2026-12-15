@@ -355,3 +355,30 @@ Reuni os componentes desenvolvidos: apresentação, página de obra, cartão, na
 O trabalho evoluiu de uma composição inicial com imagem e texto para um conjunto de estruturas e componentes de interface. O último registo apresenta os elementos reunidos no Figma, evidenciando a organização do projeto e a reutilização de componentes.
 
 Como próximos passos, proponho integrar os componentes nas páginas do portefólio, rever a consistência visual e testar a navegação e o comportamento do layout em diferentes dimensões. Estes passos não estão comprovados pelas capturas atuais.
+
+
+---
+
+# Atividade 2 — Wireframes
+
+## 15 de dezembro de 2026
+
+### B — Ponto · Lista de tarefas
+
+Na lista, separei duas ações que se podem confundir num ecrã pequeno. O círculo serve para marcar ou desmarcar uma tarefa e o título dá acesso aos detalhes. Para distinguir as tarefas concluídas, usei um visto e risquei o título.
+
+No último ecrã já não aparece a tarefa «Terminar trabalho de Interfaces». Antes de a retirar da lista, incluí uma confirmação para dar ao utilizador a oportunidade de cancelar.
+
+![Seis ecrãs do Ponto, da lista inicial à lista após a eliminação](prints/01-wireframe-ponto.webp)
+
+*Figura 33 — Wireframes do Ponto no Figma.*
+
+### D — Lume · Ementa digital
+
+Na página inicial, dei mais espaço à sugestão do chefe. Deixei também o início das entradas visível para indicar que a ementa continua abaixo. Mantive as quatro categorias no topo para se poder passar diretamente dos pratos às bebidas, por exemplo.
+
+Nas listas, alinhei os preços à direita para facilitar a comparação. No caso do polvo à lagareiro, reservei um ecrã para a descrição, os ingredientes e os alergénios.
+
+![Página inicial do Lume, quatro categorias e detalhes do polvo à lagareiro](prints/02-wireframe-lume.webp)
+
+*Figura 34 — Wireframes do Lume no Figma.*
