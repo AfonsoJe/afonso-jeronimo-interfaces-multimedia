@@ -425,3 +425,55 @@ No modo de apresentação, testei os botões e os filtros. Para consultar os det
 *Figura 38 — Lista de tarefas no modo de apresentação.*
 
 **Recursos** · [Figma](https://www.figma.com/design/) · [Inter no Google Fonts](https://fonts.google.com/specimen/Inter) · [Licença da Inter](https://github.com/google/fonts/blob/main/ofl/inter/OFL.txt)
+
+
+---
+
+## Lume — Ementa digital
+
+**15 de dezembro de 2026 · Exercício D**
+
+[Abrir a ementa no Figma](https://www.figma.com/proto/MUEdlty3x7ilHfN2Obf23w/Atividade-2-%E2%80%94-Afonso-Jer%C3%B3nimo-%E2%80%94-A045104?node-id=4-240&p=f&t=zfCtgMtLUvPEt6Nj-1&scaling=min-zoom&content-scaling=fixed&page-id=1%3A3&starting-point-node-id=4%3A240)
+
+Para consultar a ementa no telemóvel, basta ler o código QR ou abrir a ligação acima.
+
+[<img src="prints/lume-qr.png" width="240" alt="Código QR de acesso à ementa do Lume">](https://www.figma.com/proto/MUEdlty3x7ilHfN2Obf23w/Atividade-2-%E2%80%94-Afonso-Jer%C3%B3nimo-%E2%80%94-A045104?node-id=4-240&p=f&t=zfCtgMtLUvPEt6Nj-1&scaling=min-zoom&content-scaling=fixed&page-id=1%3A3&starting-point-node-id=4%3A240)
+
+### 1. Identidade visual
+
+Quis que a ementa lembrasse uma carta de restaurante em papel. Escolhi um fundo creme e usei terracota no nome do restaurante, nos preços e na categoria selecionada. Comecei por organizar os textos e reservar espaço para as imagens. Assim, consegui comparar o alinhamento dos preços mesmo quando o nome do prato ocupava duas linhas.
+
+![Seis ecrãs da ementa com os espaços reservados para as imagens](prints/07-lume-progresso.webp)
+
+*Figura 39 — Primeira aplicação da cor e da tipografia.*
+
+### 2. Imagens e destaques
+
+Na página inicial, dei mais espaço ao polvo à lagareiro, a sugestão do chefe. Repeti a mesma imagem na lista de pratos e nos detalhes para ser fácil reconhecer o prato. No risoto de cogumelos, acrescentei a indicação «Vegetariano» por baixo da descrição.
+
+![Ementa com imagens, preços, sugestão do chefe e indicação de opção vegetariana](prints/08-lume-aperfeicoamento.webp)
+
+*Figura 40 — Ementa com as imagens dos pratos e das bebidas.*
+
+### 3. Navegação
+
+Liguei as quatro categorias no Figma e testei dois caminhos para chegar aos detalhes do polvo. Um começa na sugestão do chefe e o outro na secção «Pratos». A seta permite regressar ao ecrã anterior, enquanto o botão «Voltar à ementa» leva à página inicial.
+
+![Ligações do protótipo entre a página inicial, as quatro categorias e os detalhes do prato](prints/09-lume-interacoes.webp)
+
+*Figura 41 — Interações entre os seis ecrãs.*
+
+### 4. Resultado final
+
+Na página inicial, deixei a primeira entrada visível logo abaixo da sugestão do chefe. Desta forma, quem abre a ementa vê de imediato o destaque do restaurante e percebe onde começa a lista de produtos.
+
+![Página inicial do Lume com o polvo à lagareiro e a primeira entrada](prints/10-lume-final.webp)
+
+*Figura 42 — Página inicial em modo de apresentação.*
+
+### Recursos do Lume
+
+- **Imagens** — Gerei as 16 imagens de comida e bebidas com a ferramenta de geração de imagens do [Figma AI](https://www.figma.com/ai/). A imagem do pão aparece em dois ecrãs e a do polvo em três. Não usei fotografias de sites externos, pelo que não há ligações individuais para fotógrafos ou bancos de imagens.
+- **[Lora](https://fonts.google.com/specimen/Lora)** — Nome do restaurante e títulos. [Licença SIL Open Font License 1.1](https://github.com/google/fonts/blob/main/ofl/lora/OFL.txt).
+- **[DM Sans](https://fonts.google.com/specimen/DM+Sans)** — Navegação, nomes dos pratos, descrições e preços. [Licença SIL Open Font License 1.1](https://github.com/google/fonts/blob/main/ofl/dmsans/OFL.txt).
+- **Navegação** — Usei o carácter «←» para voltar. Não recorri a bibliotecas externas de ícones ou de componentes.
