@@ -382,3 +382,46 @@ Nas listas, alinhei os preços à direita para facilitar a comparação. No caso
 ![Página inicial do Lume, quatro categorias e detalhes do polvo à lagareiro](prints/02-wireframe-lume.webp)
 
 *Figura 34 — Wireframes do Lume no Figma.*
+
+
+---
+
+## Ponto — Desenvolvimento do protótipo
+
+**15 de dezembro de 2026 · Exercício B**
+
+[Abrir o protótipo interativo do Ponto no Figma](https://www.figma.com/proto/MUEdlty3x7ilHfN2Obf23w/Atividade-2-%E2%80%94-Afonso-Jer%C3%B3nimo-%E2%80%94-A045104?node-id=4-2&t=5rlLehghUptH4Vmk-1&scaling=min-zoom&content-scaling=fixed&page-id=1%3A2&starting-point-node-id=4%3A2&show-proto-sidebar=1)
+
+### 1. Cor e tipografia
+
+Parti dos seis ecrãs do wireframe. Usei verde para destacar o botão de criar uma tarefa e o de guardar. Reservei o vermelho para a eliminação. Na lista, dei mais destaque ao título de cada tarefa e coloquei a data logo por baixo, em cinzento.
+
+![Primeira aplicação de cor e tipografia aos seis ecrãs do Ponto](prints/03-ponto-progresso.webp)
+
+*Figura 35 — Primeira versão a cores.*
+
+### 2. Ajustes nos seis ecrãs
+
+Ajustei o espaço entre as tarefas e arredondei os cantos dos campos e dos botões. Acrescentei um pequeno ponto verde ao lado do nome da aplicação. Na confirmação de eliminação, escureci o fundo para destacar a escolha entre «Cancelar» e «Apagar».
+
+![Os seis ecrãs após os ajustes na lista, no formulário e na confirmação](prints/04-ponto-aperfeicoamento.webp)
+
+*Figura 36 — Aperfeiçoamento da interface.*
+
+### 3. Interações
+
+Para simular a criação de uma tarefa, acrescentei dois ecrãs. O primeiro mostra o formulário preenchido com o título «Preparar apresentação», a descrição e a data de entrega. Ao tocar em «Guardar tarefa», a nova tarefa aparece no topo da lista. Criei mais dois ecrãs para os filtros «Pendentes» e «Concluídas».
+
+![Ligações entre os seis ecrãs iniciais e os quatro estados adicionais](prints/05-ponto-interacoes.webp)
+
+*Figura 37 — Ligações entre os dez ecrãs no Figma.*
+
+### 4. Resultado final
+
+No modo de apresentação, testei os botões e os filtros. Para consultar os detalhes de «Terminar trabalho de Interfaces», toquei no título. Para marcar e desmarcar a mesma tarefa, usei o círculo à esquerda. Na imagem, «Ir ao ginásio» aparece com um visto e o texto riscado, o que permite reconhecer uma tarefa concluída mesmo sem distinguir as cores.
+
+![Ecrã inicial do Ponto com quatro tarefas pendentes e uma concluída](prints/06-ponto-final.webp)
+
+*Figura 38 — Lista de tarefas no modo de apresentação.*
+
+**Recursos** · [Figma](https://www.figma.com/design/) · [Inter no Google Fonts](https://fonts.google.com/specimen/Inter) · [Licença da Inter](https://github.com/google/fonts/blob/main/ofl/inter/OFL.txt)
