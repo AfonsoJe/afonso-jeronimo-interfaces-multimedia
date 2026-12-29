@@ -477,3 +477,48 @@ Na página inicial, deixei a primeira entrada visível logo abaixo da sugestão 
 - **[Lora](https://fonts.google.com/specimen/Lora)** — Nome do restaurante e títulos. [Licença SIL Open Font License 1.1](https://github.com/google/fonts/blob/main/ofl/lora/OFL.txt).
 - **[DM Sans](https://fonts.google.com/specimen/DM+Sans)** — Navegação, nomes dos pratos, descrições e preços. [Licença SIL Open Font License 1.1](https://github.com/google/fonts/blob/main/ofl/dmsans/OFL.txt).
 - **Navegação** — Usei o carácter «←» para voltar. Não recorri a bibliotecas externas de ícones ou de componentes.
+
+---
+
+## Lume — Livro de receitas
+
+**29 de dezembro de 2026 · Exercício 3 · Opção X**
+
+### 1. Do restaurante à cozinha de casa
+
+No exercício anterior, usei o Lume para apresentar a ementa de um restaurante. Desta vez, quis explorar uma tarefa diferente no telemóvel. Como pode alguém escolher uma receita com o tempo e o dinheiro que tem disponíveis e depois segui-la enquanto cozinha?
+
+Comecei por organizar seis ecrãs em tons de cinzento. Deixei espaços para as fotografias para conseguir avaliar a posição da pesquisa, dos títulos e dos botões antes de trabalhar a identidade visual.
+
+![Visão geral dos seis esboços comentados da aplicação Lume](prints/11-lume-receitas-wireframes.png)
+
+*Figura 43 — Wireframes de baixa fidelidade e comentários sobre cada ecrã.*
+
+### 2. Encontrar uma receita
+
+Na barra inferior, agrupei a navegação em **Início**, **Explorar** e **Favoritos**. No Início, coloquei a pesquisa acima da receita em destaque. Quem já sabe o que quer cozinhar pode começar a escrever de imediato. Quem procura ideias pode percorrer as sugestões.
+
+No ecrã Explorar, desenhei um painel de filtros que deixa parte do catálogo visível. No exemplo, há seis receitas e a escolha «Até 30 min» reduz a lista a três. Incluí essa contagem no botão «Mostrar 3 resultados» para antecipar o efeito da escolha antes de fechar o painel.
+
+![Início, catálogo com seis receitas e painel com filtros de tempo, custo e categoria](prints/12-lume-receitas-wireframes-01.png)
+
+*Figura 44 — Da pesquisa inicial à seleção de receitas que demoram até 30 minutos.*
+
+### 3. Guardar e preparar uma receita
+
+Usei a massa com cogumelos como exemplo para estudar o percurso completo. Na ficha da receita, coloquei o seletor de doses junto aos ingredientes para tornar mais clara a relação entre o número de pessoas e as quantidades. Nos Favoritos, reservei um botão em cada cartão para retirar uma receita da lista sem abrir a ficha.
+
+Para a preparação, separei a leitura em passos. O esboço mostra «Saltear os cogumelos», o segundo de quatro passos. A barra de progresso indica quanto falta e os botões «Anterior» e «Seguinte» ficam na parte inferior do ecrã.
+
+![Ficha da massa com cogumelos para duas doses, quatro favoritos e segundo passo da preparação](prints/13-lume-receitas-wireframes-02.png)
+
+*Figura 45 — Detalhes da receita, gestão dos favoritos e preparação passo a passo.*
+
+### 4. O que quero rever na próxima versão
+
+Ao comparar os esboços, reparei que «Rápidas» aparece ao lado de «Vegetarianas» e «Sobremesas», embora o tempo já tenha um filtro próprio. Na próxima versão, vou separar a duração das categorias. Quero também testar se o ícone do caixote do lixo nos Favoritos dá a entender que a receita será apagada. Uma alternativa é usar o mesmo coração do catálogo, preenchido quando a receita está guardada.
+
+### Ferramentas utilizadas nesta etapa
+
+- [Figma Make](https://www.figma.com/make/) — geração dos wireframes a partir das instruções de desenho.
+- [ChatGPT](https://chatgpt.com/) — apoio na organização dos requisitos, na preparação do prompt e na documentação dos esboços.
