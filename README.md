@@ -557,3 +557,38 @@ Na ficha do polvo à lagareiro, agrupei o tempo, o custo e a dificuldade numa fa
 #### O que falta rever
 
 Ao comparar os ecrãs, reparei que a categoria «Peixe» aparece como «Peixe e marisco» na ficha do polvo. Na próxima versão, quero uniformizar o nome e confirmar os tempos das receitas antes de testar os filtros. Também quero verificar se o coração continua visível sobre fotografias claras e escuras.
+
+
+### 6. Fotografias e modo de preparação
+
+**29 de dezembro de 2026 · Protótipo em desenvolvimento**
+
+Comecei por trabalhar o seletor de doses, a lista de ingredientes e o modo de preparação. Depois substituí os espaços vazios pelas fotografias. Assim pude comparar os mesmos ecrãs antes e depois de introduzir as imagens.
+
+#### Do destaque ao catálogo
+
+Repeti a fotografia do polvo à lagareiro no destaque e na ficha para que fosse fácil reconhecer o prato. O círculo branco à volta do coração separa o ícone das cores e texturas da fotografia.
+
+![Página inicial com o polvo à lagareiro em destaque e fotografias nas categorias](prints/17-lume-receitas-inicio.png)
+
+*Figura 49 — Destaque e categorias com fotografias.*
+
+Ao rever o catálogo, corrigi os tempos da bruschetta de tomate, do paté de atum e do bife com molho de cogumelos para 15, 10 e 25 minutos, respetivamente. Esta alteração vai influenciar os resultados dos filtros. Por exemplo, a bruschetta passa a aparecer numa pesquisa de receitas até 15 minutos.
+
+![Catálogo com 12 resultados e quatro cartões completos com fotografia, tempo e custo](prints/18-lume-receitas-catalogo.png)
+
+*Figura 50 — Comparação do tempo e do custo entre receitas.*
+
+#### Da lista de ingredientes ao primeiro passo
+
+Uniformizei a categoria «Peixe» entre o catálogo e a ficha do polvo. Junto de cada ingrediente acrescentei uma caixa de seleção para assinalar o que já está preparado. A ficha mostra as quantidades para duas doses. Falta confirmar se, ao passar para quatro, o polvo aumenta de 800 g para 1,6 kg e as batatas de 400 g para 800 g.
+
+![Ficha do polvo à lagareiro para duas doses com caixas de seleção junto dos ingredientes](prints/19-lume-receitas-polvo.png)
+
+*Figura 51 — Seletor de doses, ingredientes e botão «Começar a cozinhar».*
+
+No modo de preparação, dei mais espaço à instrução atual. Para cozer o polvo, a secção «Neste passo» mostra apenas o polvo e o louro. Assim, quem está a cozinhar pode consultar as quantidades sem voltar à lista completa. No primeiro dos quatro passos, o botão «Anterior» aparece esbatido e «Seguinte» destaca-se em terracota.
+
+![Primeiro passo de quatro com a instrução para cozer o polvo e as quantidades de polvo e louro](prints/21-lume-receitas-preparacao.png)
+
+*Figura 52 — Preparação do polvo com indicação do passo atual e dos ingredientes necessários.*
