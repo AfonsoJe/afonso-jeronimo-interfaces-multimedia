@@ -522,3 +522,38 @@ Ao comparar os esboços, reparei que «Rápidas» aparece ao lado de «Vegetaria
 
 - [Figma Make](https://www.figma.com/make/) — geração dos wireframes a partir das instruções de desenho.
 - [ChatGPT](https://chatgpt.com/) — apoio na organização dos requisitos, na preparação do prompt e na documentação dos esboços.
+
+
+### 5. Primeira versão visual do Lume
+
+**29 de dezembro de 2026 · Protótipo em desenvolvimento**
+
+Passei dos esboços a preto e branco para uma primeira versão a cores no mesmo projeto do Figma. Mantive os espaços das fotografias vazios para perceber se era fácil distinguir a receita em destaque, comparar os cartões e encontrar os ingredientes só pela disposição do texto e dos controlos.
+
+#### Início
+
+Recuperei o fundo creme e o terracota da ementa do Lume. Usei o terracota no botão dos filtros e no separador ativo. Na barra inferior, acrescentei um traço por cima do ícone para assinalar a página atual mesmo sem distinguir as cores.
+
+![Início com pesquisa, destaque para o polvo à lagareiro e categorias ainda sem fotografias](prints/14-lume-receitas-inicio.png)
+
+*Figura 46 — Primeira aplicação da cor e da tipografia ao ecrã inicial.*
+
+#### Explorar
+
+Retirei «Rápidas» da lista de categorias para deixar a duração nos filtros. O catálogo indica 12 resultados e apresenta duas receitas por linha. Alinhei o tempo e o custo na base dos cartões para facilitar a comparação entre pratos com nomes de comprimentos diferentes.
+
+![Catálogo em duas colunas com categorias, ordenação e indicação de tempo e custo em cada cartão](prints/15-lume-receitas-catalogo.png)
+
+*Figura 47 — Catálogo antes da introdução das fotografias.*
+
+#### Detalhes da receita
+
+Na ficha do polvo à lagareiro, agrupei o tempo, o custo e a dificuldade numa faixa verde-clara. Mantive o seletor de doses junto aos ingredientes, como no esboço. Para duas doses, a lista mostra 800 g de polvo e 400 g de batatas pequenas.
+
+![Ficha do polvo à lagareiro com seletor de duas doses, ingredientes e botão Começar a cozinhar](prints/16-lume-receitas-detalhes.png)
+
+*Figura 48 — Organização da ficha antes de acrescentar a fotografia do prato.*
+
+#### O que falta rever
+
+Ao comparar os ecrãs, reparei que a categoria «Peixe» aparece como «Peixe e marisco» na ficha do polvo. Na próxima versão, quero uniformizar o nome e confirmar os tempos das receitas antes de testar os filtros. Também quero verificar se o coração continua visível sobre fotografias claras e escuras.
